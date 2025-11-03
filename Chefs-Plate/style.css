@@ -1,0 +1,231 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Times New Roman', Times, serif;
+}
+body{
+    background-color: rgb(215, 219, 220);
+}
+header {
+  width: 100%;
+  height: 100px;
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background-color: rgb(21, 21, 21);
+  align-items: center;
+  z-index: 10;
+}
+li {
+  list-style: none;
+  font-size: 24px;
+}
+a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+}
+.logo i {
+  font-size: 50px;
+  color: green;
+}
+.logo a {
+  font-size: 32px;
+  font-weight: bolder;
+  color: rgb(255, 255, 255);
+}
+.logo {
+  text-align: center;
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+nav {
+  width: 40%;
+}
+.btn-order {
+  padding: 10px 40px;
+  color: rgb(255, 255, 255);
+  background-color: green;
+  border-radius: 50px;
+  border: 1px solid green;
+  font-size: 16px;
+  font-weight: bold;
+}
+.banner-section {
+  height: 60vh;
+  position: relative;
+  top: 100px;
+  /* border: 1px solid red; */
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      /* top color (50% black) */ rgba(0, 0, 0, 0.5) /* bottom color */
+    ),
+    url(https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg);
+  /* background-image: url(https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg); */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.banner-section h1 {
+  font-size: 64px;
+  color: rgb(255, 255, 255);
+  font-weight: 900;
+}
+.banner-section p {
+  font-size: 20px;
+  color: white;
+}
+.dishes-section {
+  width: 100%;
+  padding: 120px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+  background-color: rgb(215, 219, 220);
+
+}
+.dishes-section h1{
+    font-size: 48px;
+    font-weight: bolder;
+}
+.all-dishes {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.dish {
+  width: 23%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-self: center;
+  border-radius: 8px;
+  background-color: white;
+}
+.img {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+.img img {
+  object-fit: cover; /* use cover for better fit */
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+}
+.btn-add {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid green;
+  background-color: green;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+}
+.text {
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.dish:hover{
+    box-shadow: 2px 2px 10px rgb(146, 146, 146);
+}
+.review-section{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 120px;
+    gap: 40px;
+    background-color: darkgray;
+}
+.all-reviews{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.review{
+    width: 32%;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    background-color: white;
+
+}
+.image{
+    padding: 20px 0px;
+}
+.image img{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+.review-text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+.review-text h4{
+    text-align: end;
+    position: relative;
+
+}
+.review-text p{
+    font-size: 20px;
+}
+.stars i{
+    color: rgb(255, 208, 0);
+}
+.social-section{
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 40px 120px;
+    justify-content: space-between;
+}
+.social-section p{
+    font-size: 20px;
+
+}
+.social-section div{
+    display: flex;
+    gap: 20px;
+
+}
+.social-section div i{
+    font-size: 34px;
+    color: white;
+}
